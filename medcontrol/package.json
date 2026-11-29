@@ -1,0 +1,14 @@
+{
+  "name": "medcontrol",
+  "version": "1.0.0",
+  "description": "MedControl - controle de vacinas, medicamentos e consultas",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "seed:reset": "node src/seed.js --reset",
+    "test": "node --test"
+  }
+}
